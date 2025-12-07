@@ -1,9 +1,12 @@
+from dotenv import load_dotenv
+load_dotenv()  # Load environment variables from .env file
 from kafka import KafkaConsumer
 import json
 import time
+import os
 
 # Kafka configuration
-BOOTSTRAP_SERVERS = 'localhost:9092'
+BOOTSTRAP_SERVERS = os.getenv('KAFKA_BOOTSTRAP_SERVER', 'localhost:9092')
 TOPIC_SALES = 'sales-transactions'
 
 def consume_sales():

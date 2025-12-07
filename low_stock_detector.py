@@ -1,8 +1,11 @@
+from dotenv import load_dotenv
+load_dotenv()  # Load environment variables from .env file
 from kafka import KafkaConsumer, KafkaProducer
 import json
+import os
 
 # Configuration
-BOOTSTRAP_SERVERS = 'localhost:9092'
+BOOTSTRAP_SERVERS = os.getenv('KAFKA_BOOTSTRAP_SERVER', 'localhost:9092')
 TOPIC_INVENTORY = 'inventory-updates'
 TOPIC_ALERTS = 'low-stock-alerts'
 

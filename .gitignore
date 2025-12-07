@@ -221,9 +221,22 @@ __marimo__/
 kafka_2.13-3.9.1/
 
 # Python
+myenv/
 venv/
 __pycache__/
 *.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.env
+.env.local
+docker-compose.override.yml
+
+# Virtual Environment
+venv/
 
 # IDE
 .vscode/

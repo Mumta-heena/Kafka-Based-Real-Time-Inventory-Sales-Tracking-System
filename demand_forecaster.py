@@ -1,12 +1,15 @@
+from dotenv import load_dotenv
+load_dotenv()  # Load environment variables from .env file
 from kafka import KafkaConsumer, KafkaProducer
 import json
 import pandas as pd
 from collections import defaultdict
 import time
 from datetime import datetime
+import os
 
 # Configuration
-BOOTSTRAP_SERVERS = 'localhost:9092'
+BOOTSTRAP_SERVERS = os.getenv('KAFKA_BOOTSTRAP_SERVER', 'localhost:9092')
 TOPIC_SALES = 'sales-transactions'
 TOPIC_FORECAST = 'forecast-results'
 
