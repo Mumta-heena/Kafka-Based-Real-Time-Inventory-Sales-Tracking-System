@@ -1,0 +1,11 @@
+product_id,product_name,quantity_sold,inventory_level,sale_time
+1,Product_A,5,100,2024-12-01 10:00:00
+2,Product_B,3,50,2024-12-01 10:05:00
+3,Product_C,10,200,2024-12-01 10:10:00
+1,Product_A,2,95,2024-12-01 10:15:00
+2,Product_B,7,40,2024-12-01 10:20:00
+3,Product_C,4,190,2024-12-01 10:25:00
+1,Product_A,8,87,2024-12-01 10:30:00
+2,Product_B,12,28,2024-12-01 10:35:00
+3,Product_C,6,184,2024-12-01 10:40:00
+2,Product_B,5,23,2024-12-01 10:45:00
